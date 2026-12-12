@@ -21,11 +21,11 @@ Zewail City - CSAI101 Final Project - Spring 2026
 ----------------------------------------
 افتح terminal أو command prompt واكتب:
 
-    python main_improved.py
+    python main.py
 
 أو لو عندك Python3:
 
-    python3 main_improved.py
+    python3 main.py
 
 4. شكل ملف الأسئلة (Question File Format)
 ----------------------------------------
@@ -64,7 +64,7 @@ Zewail City - CSAI101 Final Project - Spring 2026
 
 8. الملفات المرفقة (Included Files)
 ----------------------------------------
-- main_improved.py   : الملف الرئيسي للبرنامج
+- main.py   : الملف الرئيسي للبرنامج
 - easy.txt           : أسئلة المستوى السهل
 - medium.txt         : أسئلة المستوى المتوسط
 - hard.txt           : أسئلة المستوى الصعب
